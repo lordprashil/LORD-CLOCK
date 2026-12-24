@@ -5,9 +5,9 @@
   <br/>
   Minimal design. Personal customization. Your time.
 </p>
----
 
-✨ About
+---
+About
 
 LORD CLOCK is a beautifully designed clock experience built around simplicity, personalization, and aesthetics.
 

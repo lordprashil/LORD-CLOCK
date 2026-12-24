@@ -1,10 +1,11 @@
-⏱️ LORD CLOCK
+<h1 align="center">LORD CLOCK</h1>
 
 <p align="center">
   <b>A premium home-screen clock experience.</b>
   <br/>
   Minimal design. Personal customization. Your time.
-</p>---
+</p>
+---
 
 ✨ About
 
